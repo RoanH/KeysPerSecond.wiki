@@ -1,6 +1,6 @@
 Welcome to the KeysPerSecond wiki! Currently this page only documents more extensively how to run the program without having to manually open a configuration file.
 
-There are currently 4 methods to launch the program with a specific configuration, these are written with Windows in mind by should be adaptable to Linux or Mac:
+There are currently 4 methods to launch the program with a specific configuration, these are written with Windows in mind but should be adaptable to Linux or Mac:
 
 1. **Changing the default program**: You can set KeysPerSecond as the default program for `.kps` files. Instead of launching the executable try to execute the configuration file instead. That should prompt Windows to ask you for an application to open the file with. Then you need to scroll all the way to the bottom where you can manually locate a program and then you just give it the location of the KeysPerSecond executable. As long as you do not move the KeysPerSecond executable you should be able to launch the configuration by just double clicking your configuration file to launch the program.
 
