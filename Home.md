@@ -6,7 +6,7 @@ There are currently 4 methods to launch the program with a specific configuratio
 
 2. **Using a batch script**: You can write a small batch script that will launch the program with a specific configuration file. The content of the script is simply `"C:\path\to\KeysPerSecond.exe" "C:\path\to\config.kps"` (keep the quotes) and you save that as `somename.bat` (make sure it doesn't save as `.bat.txt`). Then you can just double click this file to launch the program with that config.
 
-3. **Using a shortcut**: You can copy the KeysPerSecond executable and then right click somewhere and paste a shortcut. You can now right click this shortcut and go to properties. In properties you should not update the target field to include the configuration file you want to use, this should give something like `"C:\path\to\KeysPerSecond.exe" "C:\path\to\config.kps"` (keep the quotes). After saving these changes you can now double click the shortcut to start with the set configuration file.
+3. **Using a shortcut**: You can copy the KeysPerSecond executable and then right click somewhere and paste a shortcut. You can now right click this shortcut and go to properties. In properties you should now update the target field to include the configuration file you want to use, this should give something like `"C:\path\to\KeysPerSecond.exe" "C:\path\to\config.kps"` (keep the quotes). After saving these changes you can now double click the shortcut to start with the set configuration file.
 
 4. **Drag & Drop**: You can drag & drop your configuration file onto the KeysPerSecond executable and that will launch it with the given configuration file without showing any configuration steps.
 
